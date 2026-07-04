@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>CYBORG | The Future of Neural & Cybernetic Technology</title>
+  <meta name="description" content="Explore CYBORG - the vanguard of next-generation AI integrations, neural interfaces, robotics, and cybernetic enhancement technology.">
+  <meta name="keywords" content="cyborg, cybernetics, AI, neural interface, robotics, future technology, quantum computing">
+  <meta name="author" content="Antigravity Team">
+  
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cyberpunk-theme">
+
+  <!-- Background Elements -->
+  <canvas id="particles-canvas"></canvas>
+  <div class="ambient-glows">
+    <div class="glow-circle blue"></div>
+    <div class="glow-circle purple"></div>
+    <div class="glow-circle cyan"></div>
+  </div>
+
+  <!-- Custom Cursor Glow -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- 1. Sticky Navigation Bar -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="#home" class="logo cursor-trigger">
+        <i class="fa-solid fa-microchip"></i>CYBORG
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-item cursor-trigger active">Home</a></li>
+        <li><a href="#features" class="nav-item cursor-trigger">Features</a></li>
+        <li><a href="#about" class="nav-item cursor-trigger">About</a></li>
+        <li><a href="#technologies" class="nav-item cursor-trigger">Technologies</a></li>
+        <li><a href="#timeline" class="nav-item cursor-trigger">Timeline</a></li>
+        <li><a href="#testimonials" class="nav-item cursor-trigger">Testimonials</a></li>
+        <li><a href="#contact" class="nav-item cursor-trigger">Contact</a></li>
+      </ul>
+      
+      <button class="hamburger cursor-trigger" id="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content scroll-animate">
+      <div class="hero-subtitle">
+        <i class="fa-solid fa-bolt"></i> Cybernetic Integration Engine
+      </div>
+      <h1 class="hero-title">
+        THE FUTURE IS <br>
+        <span id="typing-text">CYBORG</span><span class="cursor">|</span>
+      </h1>
+      <p class="hero-desc">
+        Pioneering the synthesis of biological cognition and quantum computing. Enhance human potential through next-generation neural nodes, sub-dermal nanotechnology, and autonomous robotic symbiosis.
+      </p>
+      <div class="hero-actions">
+        <a href="#features" class="btn btn-primary cursor-trigger cyber-corners">
+          Explore Core <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+        <a href="#about" class="btn btn-secondary cursor-trigger">
+          Learn More
+        </a>
+      </div>
+    </div>
+    
+    <div class="hero-visual scroll-animate">
+      <div class="cyborg-core-container">
+        <div class="cyborg-ring cyborg-ring-1"></div>
+        <div class="cyborg-ring cyborg-ring-2"></div>
+        <div class="cyborg-ring cyborg-ring-3"></div>
+        <div class="cyborg-center">
+          <div class="cyborg-eye-pupil"></div>
+        </div>
+        <div class="cyborg-hud-line"></div>
+        <div class="cyborg-hud-data hud-tl">SYS_ACTIVE: 100%</div>
+        <div class="cyborg-hud-data hud-tr">NEURAL_LINK: EST</div>
+        <div class="cyborg-hud-data hud-bl">CORE_TEMP: 32C</div>
+        <div class="cyborg-hud-data hud-br">LOAD: OPTIMAL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Features Section -->
+  <section id="features" class="section">
+    <div class="section-header scroll-animate">
+      <h2 class="section-title">Augmented Features</h2>
+      <p class="section-subtitle">Unlocking human capabilities through state-of-the-art cybernetic components and advanced tech stacks.</p>
+    </div>
+    
+    <div class="features-grid">
+      <!-- Card 1 -->
+      <div class="glass-card feature-card scroll-animate cyber-corners">
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-brain"></i>
+        </div>
+        <h3>Artificial Intelligence</h3>
+        <p>Dynamic cloud-connected cognitive models operating at sub-millisecond latencies to guide reasoning and accelerate learning.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="glass-card feature-card scroll-animate cyber-corners">
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+        <h3>Neural Interface</h3>
+        <p>Seamless brain-computer links translating synaptic signals directly into digital command inputs with absolute precision.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="glass-card feature-card scroll-animate cyber-corners">
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-robot"></i>
+        </div>
+        <h3>Robotics</h3>
+        <p>High-tensile carbon fiber prosthetic integrations and external skeleton enhancements built for extreme endurance.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      
+      <!-- Card 4 -->
+      <div class="glass-card feature-card scroll-animate cyber-corners">
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-atom"></i>
+        </div>
+        <h3>Quantum Computing</h3>
+        <p>On-board nano-qubit arrays resolving encryption algorithms and complex calculations locally in real-time.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      
+      <!-- Card 5 -->
+      <div class="glass-card feature-card scroll-animate cyber-corners">
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h3>Cyber Security</h3>
+        <p>Active biological and cryptographic firewall defenses shielding mental links from unauthorized neural hijacking.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      
+      <!-- Card 6 -->
+      <div class="glass-card feature-card scroll-animate cyber-corners">
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-gears"></i>
+        </div>
+        <h3>Smart Automation</h3>
+        <p>Hyper-predictive subconscious systems executing daily interactions and scheduling tasks without active cognitive strain.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Statistics Section -->
+  <section id="stats" class="section stats">
+    <div class="stats-container">
+      <div class="stat-item scroll-animate">
+        <div class="stat-number" data-target="120">0</div>
+        <div class="stat-label">Projects Completed</div>
+      </div>
+      
+      <div class="stat-item scroll-animate">
+        <div class="stat-number" data-target="50">0</div>
+        <div class="stat-label">Researchers</div>
+      </div>
+      
+      <div class="stat-item scroll-animate">
+        <div class="stat-number" data-target="20">0</div>
+        <div class="stat-label">Countries Active</div>
+      </div>
+      
+      <div class="stat-item scroll-animate">
+        <div class="stat-number" data-target="100">0</div>
+        <div class="stat-label">Innovation Ratio</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. About Section -->
+  <section id="about" class="section">
+    <div class="about-container">
+      <div class="about-visual scroll-animate">
+        <div class="about-emblem">
+          <div class="tech-link-lines"></div>
+          <div class="hex-outer"></div>
+          <div class="hex-mid"></div>
+          <div class="hex-inner">
+            <i class="fa-solid fa-hand-fist"></i>
+          </div>
+          <!-- Tech nodes orbiting -->
+          <div class="tech-node node-1"></div>
+          <div class="tech-node node-2"></div>
+          <div class="tech-node node-3"></div>
+          <div class="tech-node node-4"></div>
+          <div class="tech-node node-5"></div>
+          <div class="tech-node node-6"></div>
+        </div>
+      </div>
+      
+      <div class="about-content scroll-animate">
+        <h2 class="section-title" style="text-align: left; padding-bottom: 10px;">Our Initiative</h2>
+        <h3>Fusing <span>Humanity</span> and <span>Machinery</span></h3>
+        <p class="about-text">
+          Established in 2023, CYBORG has been dedicated to bridging the divide between organic tissue and high-frequency digital architectures. We believe the future of evolution lies in collaborative cyborg integration rather than purely software-based artificial intelligence.
+        </p>
+        
+        <div class="about-features-list">
+          <div class="about-list-item">
+            <i class="fa-solid fa-square-check"></i>
+            <span>FDA approved cybernetic neural link standards.</span>
+          </div>
+          <div class="about-list-item">
+            <i class="fa-solid fa-square-check"></i>
+            <span>Self-assembling nano-graphene synaptic meshes.</span>
+          </div>
+          <div class="about-list-item">
+            <i class="fa-solid fa-square-check"></i>
+            <span>100% immune system compatibility guarantee.</span>
+          </div>
+        </div>
+        
+        <div>
+          <a href="#contact" class="btn btn-primary cursor-trigger cyber-corners">
+            Connect With Us <i class="fa-solid fa-link"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Technologies Section -->
+  <section id="technologies" class="section">
+    <div class="section-header scroll-animate">
+      <h2 class="section-title">Core Technologies</h2>
+      <p class="section-subtitle">The software engineering tools, hardware foundations, and cognitive platforms powering the cyborg ecosystem.</p>
+    </div>
+    
+    <div class="tech-grid">
+      <!-- Tech Card 1 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="95">
+        <i class="fa-brands fa-html5 tech-icon"></i>
+        <h4>HTML5 Structure</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- Tech Card 2 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="90">
+        <i class="fa-brands fa-css3-alt tech-icon"></i>
+        <h4>CSS3 Visuals</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- Tech Card 3 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="85">
+        <i class="fa-brands fa-square-js tech-icon"></i>
+        <h4>JavaScript Core</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- Tech Card 4 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="80">
+        <i class="fa-brands fa-python tech-icon"></i>
+        <h4>Python Processing</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- Tech Card 5 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="75">
+        <i class="fa-solid fa-network-wired tech-icon"></i>
+        <h4>Machine Learning</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- Tech Card 6 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="85">
+        <i class="fa-solid fa-bezier-curve tech-icon"></i>
+        <h4>Neural AI Node</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- Tech Card 7 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="70">
+        <i class="fa-solid fa-cloud-bolt tech-icon"></i>
+        <h4>Cloud Computing</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- Tech Card 8 -->
+      <div class="glass-card tech-card scroll-animate" data-progress="90">
+        <i class="fa-solid fa-robot tech-icon"></i>
+        <h4>Kinematic Robotics</h4>
+        <div class="tech-bar-container">
+          <div class="tech-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Timeline Section -->
+  <section id="timeline" class="section">
+    <div class="section-header scroll-animate">
+      <h2 class="section-title">Initiative Timeline</h2>
+      <p class="section-subtitle">Chronological visual mapping of our path from foundational research to global biological integration.</p>
+    </div>
+    
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+      
+      <!-- Timeline Left -->
+      <div class="timeline-item left scroll-animate">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content cyber-corners">
+          <div class="timeline-year">2023</div>
+          <h4>Conceptual Research</h4>
+          <p>Initial feasibility mapping of graphene-silicon neural transmitters. Successfully tested in controlled lab bio-environments with high stability ratios.</p>
+        </div>
+      </div>
+      
+      <!-- Timeline Right -->
+      <div class="timeline-item right scroll-animate">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content cyber-corners">
+          <div class="timeline-year">2024</div>
+          <h4>Hardware Prototyping</h4>
+          <p>Fabrication of the first Cyber-Core ocular module and sub-dermal neural sensory nodes. Successfully established secure wireless signal pathways.</p>
+        </div>
+      </div>
+      
+      <!-- Timeline Left -->
+      <div class="timeline-item left scroll-animate">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content cyber-corners">
+          <div class="timeline-year">2025</div>
+          <h4>Beta Launcher</h4>
+          <p>Conducted human integration beta tests under safe parameters. Realized record 45% enhancement in optical processing speeds and mental math calculations.</p>
+        </div>
+      </div>
+      
+      <!-- Timeline Right -->
+      <div class="timeline-item right scroll-animate">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content cyber-corners">
+          <div class="timeline-year">2026</div>
+          <h4>Global Expansion</h4>
+          <p>Deploying licensed neural interface integration packages worldwide. Establishing modular enhancement hubs in Tokyo, London, and New York.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Testimonials Section -->
+  <section id="testimonials" class="section">
+    <div class="section-header scroll-animate">
+      <h2 class="section-title">User Logs</h2>
+      <p class="section-subtitle">Verbatim feedback logs from cybernetically augmented users who have connected their consciousness.</p>
+    </div>
+    
+    <div class="testimonials-wrapper scroll-animate">
+      <div class="testimonials-slider" id="testimonials-slider">
+        <!-- Slide 1 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar-container">
+            <div class="testimonial-avatar">
+              <!-- Inline CSS cyber-avatar instead of external image -->
+              <svg viewBox="0 0 100 100" width="100%" height="100%">
+                <circle cx="50" cy="50" r="45" fill="#0c1122" stroke="#7B2FF7" stroke-width="2"/>
+                <path d="M50 20 C60 20 65 30 65 40 C65 50 60 55 50 55 C40 55 35 50 35 40 C35 30 40 20 50 20 Z" fill="#F0F3F8"/>
+                <path d="M25 80 C25 65 35 60 50 60 C65 60 75 65 75 80" fill="none" stroke="#F0F3F8" stroke-width="4"/>
+                <circle cx="45" cy="38" r="4" fill="#00F5FF"/>
+                <rect x="52" y="36" width="10" height="4" fill="#7B2FF7"/>
+              </svg>
+            </div>
+          </div>
+          <div class="testimonial-content-wrapper">
+            <p class="testimonial-text">
+              "The neural link node boosted my coding throughput by ten times. I can trace logs directly in my optic feedback interface. Cybersecurity protection keeps everything secure. Highly recommended upgrade."
+            </p>
+            <div class="testimonial-author">
+              <h4>Aiden Vance</h4>
+              <span>Lead System Architect, CyberGrid</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Slide 2 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar-container">
+            <div class="testimonial-avatar">
+              <svg viewBox="0 0 100 100" width="100%" height="100%">
+                <circle cx="50" cy="50" r="45" fill="#0c1122" stroke="#00F5FF" stroke-width="2"/>
+                <path d="M50 20 C60 20 65 30 65 40 C65 50 60 55 50 55 C40 55 35 50 35 40 C35 30 40 20 50 20 Z" fill="#F0F3F8"/>
+                <path d="M25 80 C25 65 35 60 50 60 C65 60 75 65 75 80" fill="none" stroke="#F0F3F8" stroke-width="4"/>
+                <circle cx="55" cy="38" r="4" fill="#7B2FF7"/>
+                <rect x="38" y="36" width="10" height="4" fill="#00F5FF"/>
+              </svg>
+            </div>
+          </div>
+          <div class="testimonial-content-wrapper">
+            <p class="testimonial-text">
+              "Running ML regressions locally on my built-in quantum processor makes analytical research incredibly fast. The biological integration has zero rejection issues. Completely changed my research workflow."
+            </p>
+            <div class="testimonial-author">
+              <h4>Dr. Evelyn Carter</h4>
+              <span>Biochemical Researcher, SynthOrg Lab</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Slide 3 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar-container">
+            <div class="testimonial-avatar">
+              <svg viewBox="0 0 100 100" width="100%" height="100%">
+                <circle cx="50" cy="50" r="45" fill="#0c1122" stroke="#00FFCC" stroke-width="2"/>
+                <path d="M50 20 C60 20 65 30 65 40 C65 50 60 55 50 55 C40 55 35 50 35 40 C35 30 40 20 50 20 Z" fill="#F0F3F8"/>
+                <path d="M25 80 C25 65 35 60 50 60 C65 60 75 65 75 80" fill="none" stroke="#F0F3F8" stroke-width="4"/>
+                <line x1="38" y1="38" x2="62" y2="38" stroke="#00FFCC" stroke-width="3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="testimonial-content-wrapper">
+            <p class="testimonial-text">
+              "The physical prosthetics are lightweight yet powerful. I have gained amazing sensory dexterity. Looking forward to the next synaptic system update scheduled for next year!"
+            </p>
+            <div class="testimonial-author">
+              <h4>Marcus Stark</h4>
+              <span>Industrial Engineer, AeroMax Robotics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Nav Controls -->
+      <div class="slider-nav">
+        <button class="slider-btn prev cursor-trigger" id="prev-slide" aria-label="Previous Slide">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="slider-dots" id="slider-dots">
+          <div class="slider-dot active" data-index="0"></div>
+          <div class="slider-dot" data-index="1"></div>
+          <div class="slider-dot" data-index="2"></div>
+        </div>
+        <button class="slider-btn next cursor-trigger" id="next-slide" aria-label="Next Slide">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Contact Section -->
+  <section id="contact" class="section">
+    <div class="section-header scroll-animate">
+      <h2 class="section-title">Initialize Contact</h2>
+      <p class="section-subtitle">Submit a encrypted query to our tech division and align with the cyborg future.</p>
+    </div>
+    
+    <div class="contact-container">
+      <div class="contact-info scroll-animate">
+        <div class="glass-card contact-card cyber-corners">
+          <div class="contact-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Tech HQ</h4>
+            <p>Sector 12, Cyber-City District 4, Neo-Tokyo</p>
+          </div>
+        </div>
+        
+        <div class="glass-card contact-card cyber-corners">
+          <div class="contact-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Encrypted Comm</h4>
+            <p>uplink@cyborg.net</p>
+          </div>
+        </div>
+        
+        <div class="glass-card contact-card cyber-corners">
+          <div class="contact-icon">
+            <i class="fa-solid fa-network-wired"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Secure Frequency</h4>
+            <p>+81 (0)3 555-CORE-90</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="glass-card contact-form scroll-animate cyber-corners" id="form-card">
+        <form id="cyber-contact-form" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" class="form-input" placeholder=" " required autocomplete="off">
+            <label for="name" class="form-label">Full Name</label>
+            <span class="error-text">Please input your handle or full name.</span>
+          </div>
+          
+          <div class="form-group">
+            <input type="email" id="email" class="form-input" placeholder=" " required autocomplete="off">
+            <label for="email" class="form-label">Secure Email Address</label>
+            <span class="error-text">Provide a valid digital mail frequency.</span>
+          </div>
+          
+          <div class="form-group">
+            <input type="text" id="subject" class="form-input" placeholder=" " required autocomplete="off">
+            <label for="subject" class="form-label">Subject Link</label>
+            <span class="error-text">Please specify a subject for this transmission.</span>
+          </div>
+          
+          <div class="form-group">
+            <textarea id="message" class="form-input" rows="5" placeholder=" " required></textarea>
+            <label for="message" class="form-label">Message Packet</label>
+            <span class="error-text">Transmission packet cannot be empty.</span>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-submit cursor-trigger cyber-corners">
+            Send Packet <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <a href="#home" class="logo cursor-trigger">
+          <i class="fa-solid fa-microchip"></i>CYBORG
+        </a>
+        <p>Enhancing biological architecture with robust cybernetic assets since 2023.</p>
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" class="social-icon cursor-trigger" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="social-icon cursor-trigger" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://instagram.com" target="_blank" class="social-icon cursor-trigger" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-nav">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#home" class="cursor-trigger">Home</a></li>
+          <li><a href="#features" class="cursor-trigger">Features</a></li>
+          <li><a href="#about" class="cursor-trigger">About</a></li>
+          <li><a href="#technologies" class="cursor-trigger">Technologies</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-subscribe">
+        <h4>Sync Frequency</h4>
+        <p>Subscribe to secure periodic release updates for synaptic modules.</p>
+        <div class="subscribe-box">
+          <input type="email" placeholder="mail@domain.com" aria-label="Subscribe Email">
+          <button class="btn btn-primary cursor-trigger" style="padding: 10px 20px;">Join</button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 CYBORG Corporation. All rights reserved.</p>
+      <p>Secure Node Uplink: Active</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top cursor-trigger" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Success Modal Popup -->
+  <div class="success-overlay" id="success-overlay">
+    <div class="glass-card success-card cyber-corners">
+      <div class="success-icon">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h3>Transmission Transmitted!</h3>
+      <p>Your cybernetic data packet has been signed and successfully routed to our Sector 12 receivers.</p>
+      <button class="btn btn-primary cursor-trigger" id="close-success-btn">Acknowledge</button>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
